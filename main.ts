@@ -1,14 +1,14 @@
-// One-Star Review, Written by the Cat
-// Writes a single funny one-star review, in the voice of a house cat,
-// of its owner's work-from-home setup, to /output/entry.txt.
-// Gate: UTF-8 text, 1-130 characters, not only whitespace.
+// One Line Only: Your Cat's Honest Review of You
+// Writes a single funny one-line cat review of its human to /output/entry.txt.
+// Gate: UTF-8 text, 1-120 characters, not only whitespace.
+// Covers: food service, closed doors, laptop-as-bed, 3am zoomies policy.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const review =
-  "One star. He works from home now: my keyboard is warm, my sunbeam is taken, and my 3 a.m. zoomies got a performance review.";
+  "Two stars: food is late, doors are locked, my bed is a laptop, and my 3am zoomies got a noise complaint. Lap's warm.";
 
-// Self-check the gate before writing: 1-130 chars, not only whitespace.
-if (review.length < 1 || review.length > 130 || review.trim().length === 0) {
+// Self-check the gate before writing: 1-120 chars, not only whitespace.
+if (review.length < 1 || review.length > 120 || review.trim().length === 0) {
   throw new Error(`review fails gate: ${review.length} chars`);
 }
 
