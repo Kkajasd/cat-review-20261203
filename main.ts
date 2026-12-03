@@ -5,7 +5,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const review =
-  "Two stars: food is late, doors are locked, my bed is a laptop, and my 3am zoomies got a noise complaint. Lap's warm.";
+  "Two stars: food's late, doors locked, bed's a laptop, 3am zoomies got a noise complaint. Five stars for the lap.";
 
 // Self-check the gate before writing: 1-120 chars, not only whitespace.
 if (review.length < 1 || review.length > 120 || review.trim().length === 0) {
